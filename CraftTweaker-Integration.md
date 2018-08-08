@@ -9,10 +9,29 @@ mods.linear.enableBuildMode(IPlayer player, String buildMode)
 ```
 ```
 /**
- * Enables the given BuildMode for the specified player. Doesn't do anything if the BuildMode is already enabled.
+ * Enables the given BuildMode for the specified player. Doesn't do anything if the BuildMode is already disabled.
  */
-mods.linear.enableBuildMode(IPlayer player, String buildMode)
+mods.linear.disableBuildMode(IPlayer player, String buildMode)
 ```
+```
+/**
+ * Clears all enabled BuildModes for the player and sets the current BuildMode to null.
+ */
+mods.linear.clearBuildModes(IPlayer player)
+```
+```
+/**
+ * Enables all BuildModes for the player.
+ */
+mods.linear.enableAllBuildModes(IPlayer player)
+```
+```
+/**
+ * Sets the player's current BuildMode
+ */
+mods.linear.setCurrentBuildMode(IPlayer player, String buildMode)
+```
+
 
 # BuildModes
 ```
