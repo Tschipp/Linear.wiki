@@ -29,10 +29,40 @@ mods.linear.enableAllBuildModes(IPlayer player)
 ```
 ```
 /**
- * Sets the player's current BuildMode
+ * Sets the player's current BuildMode.
  */
 mods.linear.setCurrentBuildMode(IPlayer player, String buildMode)
 ```
+```
+/**
+ * Gets the player's current BuildMode.
+ * returns currentBuildMode (String)
+ */
+mods.linear.getCurrentBuildMode(IPlayer player)
+```
+```
+/**
+ * Sets the player's usesConfigValues value.
+ * Is used to reset the player's data to default config values.
+ */
+mods.linear.setUsesConfigValues(IPlayer player, boolean usesConfigs)
+```
+```
+/**
+ * Sets the player's placement range for the specified gamemode.
+ * the gamemode can either be "survival" or "creative".
+ */
+mods.linear.setPlacementRange(IPlayer player, String gamemode, double range)
+```
+```
+/**
+ * Gets the player's placement range for the specified gamemode.
+ * the gamemode can either be "survival" or "creative".
+ * returns placementRange (double)
+ */
+mods.linear.getPlacementRange(IPlayer player, String gamemode)
+```
+
 
 
 # BuildModes
