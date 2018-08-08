@@ -103,10 +103,13 @@ mods.linear.setMaxPlacementDistance(IPlayer player, double maxDistance)
 mods.linear.getMaxPlacementDistance(IPlayer player)
 ```
 
-
-
+# What is the difference between placementRange and placementDistance?
+PlacementRange refers to the reach distance of the player, whereas
+placementDistance refers to the maximum distance that the player can have to a block
+for that block to get placed.
 
 # BuildModes
+These are the names for the BuildMode variables used in the commands.
 ```
 Line (3 Axes): "line_3_axes"
 Line (2 Axes): "line_2_axes" 
@@ -114,3 +117,38 @@ Line (1 Axis): "line_1_axis"
 Wall (3 Axes): "wall_3_axes" 
 Wall (2 Axes): "wall_2_axes" 
 ```
+
+# Examples
+```
+events.onPlayerCrafted(function(event as crafttweaker.event.PlayerCraftedEvent){
+    var player = event.player;
+	var name = event.output.definition.id;
+		
+	if(name == "minecraft:crafting_table")
+	{
+		mods.linear.setMaxPlacementDistance(player, 50);
+	}
+	else if(name == "minecraft:wool")
+	{
+		mods.linear.clearBuildModes(player);
+	}
+	else if(name == "minecraft:planks")
+	{
+		mods.linear.setPlacementRange(player, "survival", mods.linear.getPlacementRange(player, "survival") + 10);
+	}
+	else if(name == "minecraft:sandstone")
+	{
+		mods.linear.setPlacementRange(player, "creative", mods.linear.getPlacementRange(player, "creative") + 20);
+	}
+	else if(name == "minecraft:clay")
+	{
+		mods.linear.setCanPlaceInMidair(player, "creative", false);
+	}
+	else if(name == "minecraft:snow")
+	{
+		mods.linear.setCanPlaceInMidair(player, "survival", true);
+	}
+});
+```
+
+
