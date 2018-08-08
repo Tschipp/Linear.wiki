@@ -50,19 +50,58 @@ mods.linear.setUsesConfigValues(IPlayer player, boolean usesConfigs)
 ```
 /**
  * Sets the player's placement range for the specified gamemode.
- * the gamemode can either be "survival" or "creative".
+ * The gamemode can either be "survival" or "creative".
  */
 mods.linear.setPlacementRange(IPlayer player, String gamemode, double range)
 ```
 ```
 /**
  * Gets the player's placement range for the specified gamemode.
- * the gamemode can either be "survival" or "creative".
+ * The gamemode can either be "survival" or "creative".
  * returns placementRange (double)
  */
 mods.linear.getPlacementRange(IPlayer player, String gamemode)
 ```
-
+/**
+ * Specifies whether or not the player can place blocks in midair in the specified gamemode.
+ * The gamemode can either be "survival" or "creative".
+ */
+mods.linear.setCanPlaceInMidair(IPlayer player, String gamemode, boolean canPlace)
+```
+```
+/**
+ * Gets whether or not the player can place blocks in midair in the specified gamemode.
+ * The gamemode can either be "survival" or "creative".
+ * returns canPlace (boolean)
+ */
+mods.linear.getCanPlaceInMidair(IPlayer player, String gamemode)
+```
+```
+/**
+ * Sets the maximum amount of blocks that can be placed at once (in survival).
+ */
+mods.linear.setMaxBlocksPlaced(IPlayer player, int maxPlaced)
+```
+```
+/**
+ * Gets the maximum amount of blocks that can be placed at once (in survival).
+ * returns maxPlaced (int)
+ */
+mods.linear.getMaxBlocksPlaced(IPlayer player)
+```
+```
+/**
+ * Sets the maximum placement distance for blocks (in survival).
+ */
+mods.linear.setMaxPlacementDistance(IPlayer player, double maxDistance)
+```
+```
+/**
+ * Gets the maximum placement distance for blocks (in survival).
+ * returns maxDistance (double)
+ */
+mods.linear.getMaxPlacementDistance(IPlayer player)
+```
 
 
 # BuildModes
