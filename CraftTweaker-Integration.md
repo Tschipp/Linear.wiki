@@ -2,12 +2,16 @@ Linear can be configured using Crafttweaker
 
 # Methods
 ```
-/*
-*
-*
-*/
+/**
+ * Enables the given BuildMode for the specified player. Doesn't do anything if the BuildMode is already enabled.
+ */
 mods.linear.enableBuildMode(IPlayer player, String buildMode)
-
+```
+```
+/**
+ * Enables the given BuildMode for the specified player. Doesn't do anything if the BuildMode is already enabled.
+ */
+mods.linear.enableBuildMode(IPlayer player, String buildMode)
 ```
 
 # BuildModes
