@@ -62,6 +62,7 @@ mods.linear.setPlacementRange(IPlayer player, String gamemode, double range)
  */
 mods.linear.getPlacementRange(IPlayer player, String gamemode)
 ```
+```
 /**
  * Specifies whether or not the player can place blocks in midair in the specified gamemode.
  * The gamemode can either be "survival" or "creative".
